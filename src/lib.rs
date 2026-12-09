@@ -1,5 +1,7 @@
 //! SigmaOS-nginx — backend-dispatch library.
 #![forbid(unsafe_code)]
+pub mod nginx;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
