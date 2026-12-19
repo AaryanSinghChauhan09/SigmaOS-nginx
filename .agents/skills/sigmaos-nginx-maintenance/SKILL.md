@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nginx-maintenance
-description: Maintain SigmaOS-nginx (system): Nginx
+description: "Maintain SigmaOS-nginx (system): Nginx"
 ---
 
 # SigmaOS-nginx Maintenance & Parity Skill
