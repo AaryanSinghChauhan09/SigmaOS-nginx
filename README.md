@@ -1,6 +1,6 @@
 # SigmaOS-nginx
 
-- **Description:** Nginx
+- **Description:** SigmaOS-nginx — Cloud component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~712 non-empty LOC
 - **Tests:** `tests/` present
