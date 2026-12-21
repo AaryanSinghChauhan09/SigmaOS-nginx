@@ -1,6 +1,6 @@
 # SigmaOS-nginx
 
-- **Description:** SigmaOS-nginx — Cloud component for SigmaOS.
+- **Description:** nginx-compatible web server — HTTP reverse proxy, static file serving, TLS termination
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~712 non-empty LOC
 - **Tests:** `tests/` present
