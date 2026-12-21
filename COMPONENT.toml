@@ -7,7 +7,7 @@ description = "nginx-compatible web server — HTTP reverse proxy, static file s
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-nginx"]
 depends_on = []
 
 [maturity]
