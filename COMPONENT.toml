@@ -3,7 +3,7 @@ name = "SigmaOS-nginx"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Nginx"
+description = "SigmaOS-nginx — Cloud component for SigmaOS."
 upstream = []
 
 [contract]
