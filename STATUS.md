@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Nginx
+- **Description:** nginx-compatible web server — HTTP reverse proxy, static file serving, TLS termination
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-nginx` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
