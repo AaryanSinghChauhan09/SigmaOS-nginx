@@ -4,7 +4,7 @@ Nginx
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-nginx`
 - **Maturity:** Implemented
 - **Language:** rust
 
