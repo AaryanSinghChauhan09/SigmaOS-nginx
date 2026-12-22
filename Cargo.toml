@@ -3,7 +3,7 @@ name = "SigmaOS-nginx"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS nginx component - cloud"
+description = "nginx-compatible web server — HTTP reverse proxy, static file serving, TLS termination"
 
 [lib]
 name = "nginx"
