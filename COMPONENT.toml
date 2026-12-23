@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "nginx-compatible web server — HTTP reverse proxy, static file serving, TLS termination"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
